@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@theme {
+  --font-heading: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-body: "DM Sans", system-ui, -apple-system, sans-serif;
+  --color-canvas: #F2EEE6;
+  --color-surface: #FFFFFF;
+  --color-ink: #131313;
+  --color-brand: #1E3BD8;
+}
+
+@layer base {
+  html {
+    background-color: #F2EEE6;
+    color: #131313;
+    font-family: "DM Sans", system-ui, -apple-system, sans-serif;
+    overflow-x: hidden;
+  }
+
+  body {
+    background-color: #F2EEE6;
+    color: #131313;
+    margin: 0;
+    min-height: 100vh;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  textarea:focus-visible,
+  select:focus-visible {
+    outline: 2px solid #1E3BD8;
+    outline-offset: 2px;
+  }
+}

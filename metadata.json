@@ -1,0 +1,6 @@
+{
+  "name": "Exam Planner Agent",
+  "description": "Turn a subject syllabus and exam date into a day-by-day study plan with short notes, quizzes, and agent-guided revision suggestions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
